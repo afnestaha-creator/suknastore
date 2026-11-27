@@ -1,0 +1,6 @@
+{
+  "name": "SUKNA Store",
+  "description": "Premium Furniture E-commerce Platform for Algeria, featuring high-fidelity customer experience and Laravel PHP 12 generation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Cairo:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Cairo", sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-brand-dark: #1B3022;
+  --color-brand-medium: #2A4432;
+  --color-brand-beige: #F9F7F2;
+  --color-brand-beige-dark: #E8EAE3;
+  --color-brand-gold: #C5A880;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F9F7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #1B3022;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2A4432;
+}
+
+/* RTL Support utility classes */
+.rtl {
+  direction: rtl;
+}
+.ltr {
+  direction: ltr;
+}
